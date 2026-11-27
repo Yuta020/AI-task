@@ -33,7 +33,7 @@ ai-task/
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-cd ai-intern-takehome
+cd ai-task
 ```
 
 ### 2. Create a Virtual Environment
